@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/repomap",
+  "version": "0.1.0",
+  "description": "An MCP server + CLI that maps a codebase's symbols (functions, classes, exports) so an AI assistant can navigate it without re-reading files.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/repomap",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/repomap.git" },
+  "bin": { "repomap": "bin/repomap.js" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["mcp", "model-context-protocol", "claude", "code-navigation", "symbols", "ctags", "outline", "ai-tools", "zero-dependencies"],
+  "files": ["lib", "bin"]
+}
